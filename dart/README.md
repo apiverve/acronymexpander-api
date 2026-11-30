@@ -1,6 +1,6 @@
 # Acronym Expander API - Dart/Flutter Client
 
-Acronym Expander resolves acronyms and abbreviations into their full meanings, complete with subject categories and definitions. Submit any short term up to 20 characters to get matching expansions and explanations for each domain.
+Acronym Expander resolves acronyms and abbreviations into their full meanings, each with a category and a short description. Submit any short term up to 20 characters to get up to five meanings, most common first, from a dataset of about 67,000 acronyms built from Wikidata, the US National Library of Medicine and US government lists.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_acronymexpander.svg)](https://pub.dev/packages/apiverve_acronymexpander)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_acronymexpander: ^1.2.6
+  apiverve_acronymexpander: ^1.2.7
 ```
 
 Then run:
@@ -57,13 +57,33 @@ void main() async {
     "expansions": [
       {
         "expansion": "Application Programming Interface",
-        "description": "A set of protocols for building software",
+        "description": "A set of rules that lets software programs talk to each other",
         "category": "technology"
+      },
+      {
+        "expansion": "American Petroleum Institute",
+        "description": "U.S. trade association for the oil and natural gas industry",
+        "category": "business"
+      },
+      {
+        "expansion": "Analytical Profile Index",
+        "description": "Microbiological method for rapid identification of bacteria based on biochemical tests",
+        "category": "general"
+      },
+      {
+        "expansion": "Academia pro Interlingua",
+        "description": "Organization initially dedicated to propagating Latino sine Flexione (also called Interlingua)",
+        "category": "education"
+      },
+      {
+        "expansion": "Automobile Products of India",
+        "description": "Indian automotive company",
+        "category": "business"
       }
     ],
     "most_common": {
       "expansion": "Application Programming Interface",
-      "description": "A set of protocols for building software",
+      "description": "A set of rules that lets software programs talk to each other",
       "category": "technology"
     },
     "source": "dictionary",
