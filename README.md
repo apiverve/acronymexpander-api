@@ -1,6 +1,6 @@
 # [Acronym Expander API](https://apiverve.com/marketplace/acronymexpander?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Acronym Expander resolves acronyms and abbreviations into their full meanings, complete with subject categories and definitions. Submit any short term up to 20 characters to get matching expansions and explanations for each domain.
+Acronym Expander resolves acronyms and abbreviations into their full meanings, each with a category and a short description. Submit any short term up to 20 characters to get up to five meanings, most common first, from a dataset of about 67,000 acronyms built from Wikidata, the US National Library of Medicine and US government lists.
 
 The Acronym Expander API provides a simple, reliable way to integrate acronym expander functionality into your applications. Built for developers who need production-ready acronym expander capabilities without the complexity of building from scratch.
 
@@ -215,13 +215,33 @@ A real response from the Acronym Expander API:
     "expansions": [
       {
         "expansion": "Application Programming Interface",
-        "description": "A set of protocols for building software",
+        "description": "A set of rules that lets software programs talk to each other",
         "category": "technology"
+      },
+      {
+        "expansion": "American Petroleum Institute",
+        "description": "U.S. trade association for the oil and natural gas industry",
+        "category": "business"
+      },
+      {
+        "expansion": "Analytical Profile Index",
+        "description": "Microbiological method for rapid identification of bacteria based on biochemical tests",
+        "category": "general"
+      },
+      {
+        "expansion": "Academia pro Interlingua",
+        "description": "Organization initially dedicated to propagating Latino sine Flexione (also called Interlingua)",
+        "category": "education"
+      },
+      {
+        "expansion": "Automobile Products of India",
+        "description": "Indian automotive company",
+        "category": "business"
       }
     ],
     "most_common": {
       "expansion": "Application Programming Interface",
-      "description": "A set of protocols for building software",
+      "description": "A set of rules that lets software programs talk to each other",
       "category": "technology"
     },
     "source": "dictionary",
