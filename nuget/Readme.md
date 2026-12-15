@@ -1,7 +1,7 @@
 Acronym Expander API
 ============
 
-Acronym Expander resolves acronyms and abbreviations into their full meanings, each with a category and a short description. Submit any short term up to 20 characters to get up to five meanings, most common first, from a dataset of about 67,000 acronyms built from Wikidata, the US National Library of Medicine and US government lists.
+Acronym Expander resolves acronyms and abbreviations into their full meanings, each with a category and a short description. Submit any short term up to 20 characters to get up to five meanings, most common first, from a dataset of about 67,000 acronyms built from open encyclopedic reference data, the US National Library of Medicine and US government lists.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.AcronymExpander.svg)](https://www.nuget.org/packages/APIVerve.API.AcronymExpander)
