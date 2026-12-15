@@ -1,6 +1,6 @@
 # [Acronym Expander API](https://apiverve.com/marketplace/acronymexpander?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Acronym Expander resolves acronyms and abbreviations into their full meanings, each with a category and a short description. Submit any short term up to 20 characters to get up to five meanings, most common first, from a dataset of about 67,000 acronyms built from Wikidata, the US National Library of Medicine and US government lists.
+Acronym Expander resolves acronyms and abbreviations into their full meanings, each with a category and a short description. Submit any short term up to 20 characters to get up to five meanings, most common first, from a dataset of about 67,000 acronyms built from open encyclopedic reference data, the US National Library of Medicine and US government lists.
 
 The Acronym Expander API provides a simple, reliable way to integrate acronym expander functionality into your applications. Built for developers who need production-ready acronym expander capabilities without the complexity of building from scratch.
 
